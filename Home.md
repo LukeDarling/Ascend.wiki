@@ -17,7 +17,7 @@ Micah Hanevich.
 ## Game
 * Features
 * Screenshots
-* Project Proposal
+* [Project Proposal](https://github.com/TeamIndex0/Ascend/wiki/Project-Proposal)
 ## Design
 * Design
 * Game Specification
