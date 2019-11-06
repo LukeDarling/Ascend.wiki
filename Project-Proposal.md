@@ -22,7 +22,7 @@ The game will run on Windows 10 platforms, and will use WPF for GUI Interfacing.
 
 ## Sketch
 
-#### Game Sketch goes here
+![](https://www.lukedarling.dev/sketch.jpg)
 
 ## Features
 
