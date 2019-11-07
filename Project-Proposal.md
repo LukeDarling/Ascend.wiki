@@ -26,4 +26,31 @@ The game will run on Windows 10 platforms, and will use WPF for GUI Interfacing.
 
 ## Features
 
-#### Game Features go here
+### C-Level:
+* Technical Requirements
+  * Runs on Windows 10
+  * GUI interface using C#
+  * Will work with 1440x900 resolution
+* Functionality
+  * Title Screen
+  * About Screen
+  * Scoring
+  * Difficulty
+    * Changes where the player(s) begin(s)
+  * Sound Effects
+  * Cheat Mode
+    * Player will be able to air jump
+  * Help Screen
+  * Singleplayer game save/load
+* Singleplayer mode
+
+### B-Level:
+* Real-time, continuous action
+
+### A-Level:
+* Networked multiplayer capability
+
+### Bonus:
+* Randomly spawned animals/non-player characters
+* Temporary weapons that increase the player's attack range
+* Several Easter eggs
