@@ -8,5 +8,4 @@
 |11/06/19|Project Discussion, direction ideas|10 Minutes|
 |11/08/19|Created Time Logs and updated Wiki|50 Minutes|
 ***
-|**Total Time:**|210 Minutes / 3.5 Hours|
-|:-----------:|-----------------------|
+**Total Time:** 210 Minutes / 3.5 Hours
