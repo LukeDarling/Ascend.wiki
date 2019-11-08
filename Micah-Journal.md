@@ -2,4 +2,4 @@
 
 |  Date  |      Task      |Time Spent|
 |:------:|----------------|----------|
-|11/05/19||50 Minutes|
+|11/05/19|Brainstormed game ideas, made git organization|50 Minutes|
