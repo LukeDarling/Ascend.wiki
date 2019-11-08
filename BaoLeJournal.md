@@ -7,4 +7,4 @@
 | 11/06/2019 |Game feature discussion, difficult          |  10 Minutes  |
 | 11/08/2019 |Working on wiki page, journal               |  50 Minutes  |
 ||||
-|TOTAL TIME||2 Hours 20 Minutes|
+|### TOTAL TIME||2 Hours 20 Minutes|
