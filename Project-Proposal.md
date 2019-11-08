@@ -22,7 +22,7 @@ The game will run on Windows 10 platforms, and will use WPF for GUI Interfacing.
 
 ## Sketch
 
-![Sketch](https://github.com/TeamIndex0/Ascend/blob/master/sketch.jpg?raw=true)
+![Sketch](https://github.com/TeamIndex0/Ascend/blob/master/docs/images/sketch.jpg?raw=true)
 
 ## Features
 
