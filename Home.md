@@ -25,6 +25,6 @@ Micah Hanevich.
 ## Development
 * Test Plan
 ## Log
-* Luke Journal
-* Bao Journal
-* Micah Journal
+* [Luke Journal](https://github.com/TeamIndex0/Ascend/wiki/Luke's-Journal)
+* [Bao Journal](https://github.com/TeamIndex0/Ascend/wiki/BaoLeJournal)
+* [Micah Journal](https://github.com/TeamIndex0/Ascend/wiki/Micah-Journal)
