@@ -48,9 +48,9 @@ The game will run on Windows 10 platforms, and will use WPF for GUI Interfacing.
 * Real-time, continuous action
 
 ### A-Level:
-* Networked multiplayer capability
-
-### Bonus:
 * Randomly spawned animals/non-player characters
 * Temporary weapons that increase the player's attack range
 * Several Easter eggs
+
+### Bonus:
+* Networked multiplayer capability
