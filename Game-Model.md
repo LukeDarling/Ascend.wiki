@@ -3,7 +3,15 @@
 
 ## Game Class
 
-### 
+### Properties / Fields
+* Platforms is a List of Platform objects currently active in the game.
+* CurrentPlayer holds a reference to the Player and stores all data for them
+* GameBeginTimer is a Timer that starts when the game begins. It handles the intro countdown as well as each tick of actions
+
+### Methods
+* StartGame has the code to set up a game.
+* FinishGame has the code to properly end a game.
+* UpdateScreen has the code to update the location of objects on the screen for the player.
 
 ## Player Class
 
@@ -16,4 +24,11 @@
 ### Methods
 * HandleInput runs when a key press happens, and handles the player's movement.
 
-## Platform
+## Platform Class
+
+### Properties
+* Dimensions is an array of the platform's x-length (index 0) and y-height (index 1)
+* Location is an array of platform's x-position (index 0) and y-position (index 1)
+
+### Methods
+* ScrollDown is used by the Game to move each platform down by an appropriate amount for however fast the screen is scrolling.
