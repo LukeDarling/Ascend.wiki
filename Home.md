@@ -19,6 +19,7 @@ Ascend is being developed by Luke Darling.
 * Design
 * Game Specification
 * Road Map
+    * [Alpha](https://github.com/LukeDarling/Ascend/projects/1)
 ## Development
 * Test Plan
 ## Log
